@@ -13,7 +13,7 @@ from chromadb.utils import embedding_functions
 MODEL_NAME = "qwen2.5:0.5b" 
 OLLAMA_API_URL = "http://localhost:11434/api/generate"
 KAFKA_TOPIC = 'llm_queue'
-KAFKA_SERVER = ['localhost:9092']
+KAFKA_SERVER = ['127.0.0.1:9092']
 REDIS_HOST = 'localhost'
 REDIS_PORT = 6379
 
